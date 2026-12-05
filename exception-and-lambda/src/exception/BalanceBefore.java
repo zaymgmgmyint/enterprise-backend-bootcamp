@@ -1,4 +1,6 @@
-public class BalanceAfter {
+package exception;
+
+public class BalanceBefore {
     static void main() {
 
         int total = getBalance("AC-101") + getBalance("AC-999");
@@ -9,8 +11,6 @@ public class BalanceAfter {
         if (number.equals("AC-101")) {
             return 500;
         }
-
-        throw new AccountNotFoundException("Account not found!");
+        return -1; // -1 mean "not found"
     }
 }
-

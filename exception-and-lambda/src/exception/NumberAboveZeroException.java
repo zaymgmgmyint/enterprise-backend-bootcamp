@@ -1,3 +1,5 @@
+package exception;
+
 public class NumberAboveZeroException extends RuntimeException{
 
     public NumberAboveZeroException() {
